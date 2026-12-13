@@ -1,0 +1,9 @@
+{
+    "name": "afk-mode",
+    "displayName": "AFK Mode",
+    "author": "고",
+    "description": "HUD의 AFK 버튼 또는 F8 키로 잠수 모드를 켭니다. FPS 제한, 렌더링 최소화, 마우스 자동 이동.",
+    "version": "1.0",
+    "minGameVersion": 160,
+    "hidden": true
+}
